@@ -2,7 +2,9 @@
 
 I was the lead programmer for Velocity Robotics 20020X during the 2024–2025 VEX High Stakes season. This repository contains the C++ control code for our VEX V5 robot.
 
-This source snapshot contains robot configuration, drivetrain and arm PID controllers, driver controls, an active autonomous routine, additional commented routine scaffolds, and an error graph on the V5 Brain for tuning.
+I built drivetrain and arm PID control, autonomous motion, and driver controls, with a live error plot on the V5 Brain to support tuning. The source snapshot includes the active autonomous routine and additional commented routines.
+
+[Watch the robot in action](https://www.youtube.com/watch?v=EQBw6I2zAq8) or jump to the [PID control overview](#pid-control-overview).
 
 > Lead Programmer: **Saavan Kiran** • Team: **Velocity Robotics 20020X** • Environment: **VEXcode Pro V5 (C/C++)**
 
